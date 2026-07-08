@@ -62,7 +62,7 @@ _[EYNZone (Formerly EYNWorld)](https://eynzone.com/)_ — Nov 2021 to Present
 
 **Creator Partnership Manager**  
 _Jun 2022 to Present_  
-- Helped creators secure brand deals with Hostinger, WordPress.com, BigRock, and Omnisend  
+- Helping creators secure brand deals with brands linke; Hostinger, WordPress.com, BigRock, Bluehost, and Omnisend etc.  
 - Aligned content strategies with partnership goals and optimized performance  
 
 ---
@@ -105,7 +105,8 @@ Govt. Polytechnic Fatehpur, UP — 2021
 - 💼 LinkedIn: [linkedin.com/in/satyamvishwakarma](https://www.linkedin.com/in/satyamvishwakarma)  
 - 🌟 Bluesky: [bsky.app/profile/satyamvishwakarma.link](https://bsky.app/profile/satyamvishwakarma.link)  
 - 📘 Facebook: [facebook.com/askhellosatya](https://facebook.com/askhellosatya)  
-- 📸 Instagram: [instagram.com/ask_hellosatya](https://instagram.com/ask_hellosatya)  
+- 📸 Instagram: [instagram.com/ask_hellosatya](https://instagram.com/ask_hellosatya)
+- <img width="16" height="16" alt="wpfolks-favicon" src="https://github.com/user-attachments/assets/46db9231-08cc-4e5a-9386-a49ef7669b62" /> WPFolks: [@satya](https://wpfolks.org/folk/satya/)
 
 ---
 
