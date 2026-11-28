@@ -13,28 +13,45 @@ Outside work, I pursue poetry and photography, which inspire my creativity and a
 ## 🔭 Current Projects
 
 ### Featured: Contributor Photo Gallery
-- **Repository:** [contributor-photo-gallery](https://github.com/askhellosatya/contributor-photo-gallery)
-- **Latest Release:** v2.6.1
-- **Plugin Type:** Contributor Gallery Plugin for WordPress
-- **Key Features:** 
-  - Responsive 1-6 column grids
-  - Real-time User ID validation via username
-  - Copy-to-clipboard shortcuts
-  - Professional admin interface
-  - Card Style and customizations
-  - Docker environment for developers
-- **Target Audience:** WordPress.org photo contributors and photographers
-- **Tech Stack:** PHP, WordPress API, CSS Grid
+[![WordPress.org](https://img.shields.io/wordpress/plugin/v/contributor-photo-gallery?label=WordPress.org)](https://wordpress.org/plugins/contributor-photo-gallery/)
+[![Latest release](https://img.shields.io/github/v/release/askhellosatya/contributor-photo-gallery?label=release)](https://github.com/askhellosatya/contributor-photo-gallery/releases)
+[![Tested up to](https://img.shields.io/wordpress/plugin/tested/contributor-photo-gallery?label=WordPress)](https://wordpress.org/plugins/contributor-photo-gallery/)
+
+Show the photos you've contributed to the [WordPress.org Photo Directory](https://wordpress.org/photos/) as a responsive gallery on your own site. Now live on [WordPress.org](https://wordpress.org/plugins/contributor-photo-gallery/).
+- **Repository:** [contributor-photo-gallery](https://github.com/askhellosatya/contributor-photo-gallery) · [Try it in your browser](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/askhellosatya/contributor-photo-gallery/main/.wordpress-org/blueprints/blueprint.json)
+- **Key Features:**
+  - Gallery block plus the `[cp_gallery]` shortcode
+  - Guided setup: connect with your WordPress.org username or user ID
+  - Four card styles (Modern, Polaroid, Circle, Fixed height) and 1–6 column grids
+  - Live preview of settings at desktop, tablet and phone widths
+  - Per-block styling, caching and lazy-loading
+- **Target Audience:** WordPress.org photo contributors, photographers and community speakers
+- **Tech Stack:** PHP, WordPress Block API, CSS Grid
+
+### New: HS EEAT Single Post Template
+[![Latest release](https://img.shields.io/github/v/release/askhellosatya/hs-eeat-single-post-template?label=release)](https://github.com/askhellosatya/hs-eeat-single-post-template/releases)
+
+A single post template that builds reader trust: author box with credentials, sticky table of contents, FAQ, sources and E-E-A-T schema.
+- **Repository:** [hs-eeat-single-post-template](https://github.com/askhellosatya/hs-eeat-single-post-template) · [Try it in your browser](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/askhellosatya/hs-eeat-single-post-template/main/.wordpress-org/blueprints/blueprint.json)
+- **Key Features:**
+  - Author byline and box with job title, credentials, expertise and "Reviewed by"
+  - Summary, disclosure, FAQ and sources from one box under the editor
+  - Sticky table of contents, tracker-free share buttons and related posts
+  - BlogPosting, Person and FAQPage JSON-LD (skipped when an SEO plugin already adds schema)
+  - Works with block and classic themes
+- **Target Audience:** Bloggers, publishers and SEO-focused content teams
+- **Tech Stack:** PHP, WordPress Block Templates, JSON-LD
 
 ### Active: QuoteFrameShare
-- **Repository:** [quoteframeshare](https://github.com/askhellosatya/quoteframeshare)
-- **Latest Release:** v3.2.0.1
+[![Latest release](https://img.shields.io/github/v/release/askhellosatya/quoteframeshare?label=release)](https://github.com/askhellosatya/quoteframeshare/releases)
+
+- **Repository:** [quoteframeshare](https://github.com/askhellosatya/quoteframeshare) · [Try it in your browser](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/askhellosatya/quoteframeshare/refs/heads/main/assets/blueprints/blueprint.json)
 - **Plugin Type:** Gutenberg Block Plugin
 - **Key Features:**
   - Customizable blockquotes with citations
   - Social sharing (Facebook, WhatsApp, Telegram, X)
   - Copy-to-clipboard functionality
-  - Font Awesome integration
+  - Privacy-first: no tracking, no upsells, no external assets
 - **Target Audience:** Bloggers, poets, and content creators
 - **Tech Stack:** JavaScript, React, Gutenberg API
 
@@ -57,12 +74,12 @@ _[Barn2 Plugins](https://barn2.com/)_ — Sep 2024 to Jan 2025
 
 **Founder & Content Strategist**  
 _[EYNZone (Formerly EYNWorld)](https://eynzone.com/)_ — Nov 2021 to Present  
-- I lead SEO, digital marketing, and social media strategies  
+- Lead SEO, digital marketing, and social media strategies  
 - Supported 200+ beginners in website building, SEO, hosting, and monetization  
 
 **Creator Partnership Manager**  
 _Jun 2022 to Present_  
-- Helping creators secure brand deals with brands linke; Hostinger, WordPress.com, BigRock, Bluehost, and Omnisend etc.  
+- Helping creators secure brand deals with brands like Hostinger, WordPress.com, BigRock, Bluehost, and Omnisend  
 - Aligned content strategies with partnership goals and optimized performance  
 
 ---
@@ -71,7 +88,7 @@ _Jun 2022 to Present_
 
 **Diploma in Electronics Engineering (Micro)**  
 Govt. Polytechnic Fatehpur, UP — 2021  
-- Specializing in Electronics, Microprocessors, C Programming  
+- Specialized in Electronics, Microprocessors, C Programming  
 - Internship on PLC & SCADA, PCB Design  
 - Executed Smart City project for 2018 convocation  
 - CGPA: 7.12  
@@ -89,18 +106,12 @@ Govt. Polytechnic Fatehpur, UP — 2021
 
 ---
 
-## 🌱 Open Source & Projects
-
-- GitHub: [github.com/askhellosatya](https://github.com/askhellosatya)  
-- WordPress Profile: [profiles.wordpress.org/hellosatya](https://profiles.wordpress.org/hellosatya)  
-
----
-
 ## 📫 Connect with Me
 
 - 🌐 Website: [satyamvishwakarma.com](https://satyamvishwakarma.com)
-- 🌐 Bio Link [satyamvishwakarma.link](https://satyamvishwakarma.link/)
-- 🐘 WordPress Profile: [profiles.wordpress.org/hellosatya](https://profiles.wordpress.org/hellosatya)  
+- ✍️ Blog: [hellosatya.com](https://hellosatya.com)
+- 🔗 Bio Link: [satyamvishwakarma.link](https://satyamvishwakarma.link/)
+- 🧩 WordPress Profile: [profiles.wordpress.org/hellosatya](https://profiles.wordpress.org/hellosatya)  
 - 🐦 X (Twitter): [x.com/ask_hellosatya](https://x.com/ask_hellosatya)  
 - 💼 LinkedIn: [linkedin.com/in/satyamvishwakarma](https://www.linkedin.com/in/satyamvishwakarma)  
 - 🌟 Bluesky: [bsky.app/profile/satyamvishwakarma.link](https://bsky.app/profile/satyamvishwakarma.link)  
