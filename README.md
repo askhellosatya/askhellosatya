@@ -4,7 +4,7 @@
 
 Welcome to my GitHub! I’m a **WordPress Consultant, Blogger, and Digital Strategist**, passionate about building meaningful experiences on the web through open-source, community, and creativity.
 
-Founder of **HelloSatya** and **EYNZone**, and Partnership & Community Manager at **fdmedia** — home to [MH Themes](https://mhthemes.com/), [AAWP](https://getaawp.com/), and [ClickWhale](https://clickwhale.pro/).
+Founder of **HelloSatya** and **EYNZone**. Previously Partnership & Community Manager at **fdmedia** (home to [ClickWhale](https://clickwhale.pro/)) and Marketing Coordinator at **Barn2 Plugins**.
 
 Outside work, I pursue poetry and photography, which inspire my creativity and approach.
 
@@ -60,11 +60,10 @@ A single post template that builds reader trust: author box with credentials, st
 ## 💼 Experience
 
 **Partnership & Community Manager**  
-_[fdmedia GmbH](https://fdmedia.io/)_ — Feb 2025 to Present  
-- Identify and nurture brand & creator partnerships  
-- Grow and engage user communities  
-- Collaborate cross-functionally to promote [ClickWhale](https://clickwhale.pro/) 
-- Represent the brand in events and online communities  
+_[fdmedia GmbH](https://fdmedia.io/)_ — Feb 2025 to Sep 2026  
+- Ran brand and creator partnerships and community growth for [ClickWhale](https://clickwhale.pro/), fdmedia's link management plugin  
+- Grew and engaged user communities  
+- Represented the brand at events and in online communities  
 
 **Marketing Coordinator**  
 _[Barn2 Plugins](https://barn2.com/)_ — Sep 2024 to Jan 2025  
