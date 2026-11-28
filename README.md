@@ -100,15 +100,15 @@ Govt. Polytechnic Fatehpur, UP — 2021
 - Contributor to [WordPress 6.5 Core](https://wordpress.org/news/2024/04/regina/) release  
 - Marketing Table Co-lead, [WordCamp Asia 2025](https://asia.wordcamp.org/2025/contributor-day/)  
 - Project Manager, [do_action Bhopal 2024](https://doaction.wpbhopal.org/)
-- Active volunteer and table lead for multiple WordCamps & [PHPCamp](https://phpcamp.org/2024/volunteers/) events ([Nagpur](https://nagpur.wordcamp.org/2024/volunteers/), [Kerala](https://kerala.wordcamp.org/2024/volunteers/), [Delhi](https://delhi.wordcamp.org/2024/volunteers/), [Kolhapur](https://kolhapur.wordcamp.org/2025/volunteers/), [Asia](https://asia.wordcamp.org/2025/volunteers/))  
+- Active volunteer and table lead for multiple WordCamps & [PHPCamp](https://phpcamp.org/2024/volunteers/) events ([Nagpur](https://nagpur.wordcamp.org/2024/volunteers/), [Kerala](https://kerala.wordcamp.org/2024/volunteers/), [Delhi](https://delhi.wordcamp.org/2024/volunteers/), [Kolhapur](https://kolhapur.wordcamp.org/2025/volunteers/), [Asia](https://asia.wordcamp.org/2025/volunteers/), [Bengaluru](https://bengaluru.wordcamp.org/2026/table-leads/))  
 - Contributor across WordPress teams: Community, Core, Meetup, Marketing, Media Corps, Photos, Polyglots, Training  
 
 ---
 
 ## 📫 Connect with Me
 
-- 🌐 Website: [satyamvishwakarma.com](https://satyamvishwakarma.com)
-- ✍️ Blog: [hellosatya.com](https://hellosatya.com)
+- ✍️ Website: [satyamvishwakarma.com](https://satyamvishwakarma.com)
+- 🌐 Company: [hellosatya.com](https://hellosatya.com)
 - 🔗 Bio Link: [satyamvishwakarma.link](https://satyamvishwakarma.link/)
 - 🧩 WordPress Profile: [profiles.wordpress.org/hellosatya](https://profiles.wordpress.org/hellosatya)  
 - 🐦 X (Twitter): [x.com/ask_hellosatya](https://x.com/ask_hellosatya)  
